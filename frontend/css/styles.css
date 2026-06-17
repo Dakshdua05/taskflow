@@ -1,0 +1,117 @@
+:root {
+  --ink: #172033;
+  --muted: #68758a;
+  --line: #d9e1eb;
+  --surface: #ffffff;
+  --bg: #f4f7fb;
+  --accent: #2563eb;
+  --success: #16803c;
+  --warning: #b7791f;
+  --danger: #b42318;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.navbar-brand {
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.auth-shell {
+  max-width: 1040px;
+  padding-top: 8vh;
+}
+
+.intro-panel {
+  background: linear-gradient(145deg, #ffffff, #e9f2ff);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 36px;
+}
+
+.intro-panel h1 {
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  font-weight: 800;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 180px 180px;
+  gap: 10px;
+}
+
+.metric {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.metric span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.task-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.task-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--accent);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.task-card.priority-high {
+  border-left-color: var(--danger);
+}
+
+.task-card.priority-medium {
+  border-left-color: var(--warning);
+}
+
+.task-card.priority-low {
+  border-left-color: var(--success);
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.badge-status {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #f8fafc;
+}
+
+@media (max-width: 800px) {
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-shell {
+    padding-top: 2vh;
+  }
+}
